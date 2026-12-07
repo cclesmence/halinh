@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoàng Hà & Khánh Linh</title>
+    
+    <!-- Open Graph Meta Tags for Facebook/Messenger Link Preview -->
+    <meta property="og:title" content="Hoàng Hà & Khánh Linh">
+    <meta property="og:description" content="Chào mừng đến với trang web cưới của Hoàng Hà & Khánh Linh. Hãy cùng chúng tôi đếm ngược đến ngày đặc biệt!">
+    <meta property="og:image" content="https://halinh.vercel.app/NVT02988.jpg">
+    <meta property="og:url" content="https://halinh.vercel.app/">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card Meta Tags (optional but recommended) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hoàng Hà & Khánh Linh">
+    <meta name="twitter:description" content="Chào mừng đến với trang web cưới của Hoàng Hà & Khánh Linh. Hãy cùng chúng tôi đếm ngược đến ngày đặc biệt!">
+    <meta name="twitter:image" content="https://halinh.vercel.app/NVT02988.jpg">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Crimson+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="NVT02988.jpg">
+</head>
+<body>
+    <header>
+        <a href="#top">Trang chủ</a>
+        <a href="#invitations">Thiệp mời</a>
+        <a href="#album">Album</a>
+        <a href="#location">Địa điểm</a>
+    </header>
+    <div class="container" id="top">
+        <section class="image-section">
+            <img src="1.png" alt="Hoàng Hà & Khánh Linh">
+        </section>
+        <section id="image-section" class="image-section">
+            <img src="2.png" alt="Hoàng Hà & Khánh Linh">
+        </section>
+
+        <section class="countdown-section">
+            <h2>ĐẾM NGƯỢC TỚI NGÀY ĐẶC BIỆT</h2>
+            <div class="event-buttons">
+                <button class="event-btn active" data-event="ceremony">
+                    <i class="fas fa-church"></i> Lễ Thành Hôn
+                </button>
+                <button class="event-btn" data-event="reception">
+                    <i class="fas fa-champagne-glasses"></i> Tiệc Cưới
+                </button>
+            </div>
+            <div class="countdown-container">
+                <div class="countdown-item">
+                    <div class="countdown-number" id="days">0</div>
+                    <div class="countdown-label">Ngày</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="hours">0</div>
+                    <div class="countdown-label">Giờ</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="minutes">0</div>
+                    <div class="countdown-label">Phút</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="seconds">0</div>
+                    <div class="countdown-label">Giây</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="image-section">
+            <img src="4.png" alt="Hoàng Hà & Khánh Linh">
+        </section>
+        <section id="album" class="image-section">
+            <img src="5.png" alt="Hoàng Hà & Khánh Linh">
+        </section>
+
+                <section class="image-section">
+            <img src="6.png" alt="Hoàng Hà & Khánh Linh">
+        </section>
+
+        <section id="location" class="location-section">
+            <h2>Địa điểm tổ chức tiệc cưới</h2>
+
+            <div class="location-map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4422.09102183946!2d105.7942058!3d21.038037699999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ab3825b81c07%3A0x95ef3aeb3d5bf0f!2zVHLhu5FuZyDEkOG7k25nIFBhbGFjZQ!5e1!3m2!1svi!2s!4v1796402046826!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+            <div class="location-button">
+                <a href="https://maps.app.goo.gl/FPunzgmRt6a6a3oq7"
+                target="_blank"
+                rel="noopener noreferrer">
+                    <i class="fas fa-map-marker-alt"></i> Xem đường đi
+                </a>
+            </div>
+        </section>
+
+        <section class="image-section">
+            <img src="9.png" alt="Hoàng Hà & Khánh Linh">
+        </section>
+
+        <audio id="weddingMusic" autoplay loop>
+            <source src="Ordinary.mp3" type="audio/mpeg">
+        </audio>
+        <div class="music-control">
+            <button id="musicToggle">
+                <i class="fas fa-music"></i>
+                <span>Nhạc: Bật</span>
+            </button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
